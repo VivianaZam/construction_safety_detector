@@ -1,0 +1,8 @@
+ultralytics==8.4.226
+torch
+torchvision
+opencv-python
+matplotlib
+numpy
+pandas
+Pillow
